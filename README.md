@@ -5,13 +5,16 @@
 [![Website](https://img.shields.io/badge/Website-astrolean.io-blue)](https://astrolean.io)
 [![YouTube](https://img.shields.io/badge/YouTube-Tutorial%20Series-red)](https://www.youtube.com/watch?v=WJrw47W3OG0&list=PLSsZwlCw9byduhRCHDBPe1gt4WH46aixb)
 
-![Astrolabe Screenshot](docs/images/screenshot-2.jpg)
+<p align="center">
+  <img src="docs/images/screenshot-1.jpg" width="49%" />
+  <img src="docs/images/screenshot-2.jpg" width="49%" />
+</p>
 
 Astrolabe transforms your Lean 4 codebase into an explorable 3D universe. It parses theorems, lemmas, definitions, and their dependencies, presenting them as an interactive force-directed graph with real-time proof status tracking via LSP integration.
 
 ## Why Astrolabe?
 
-Lean 4 formalization projects can grow into thousands of interconnected theorems. Understanding the proof structure—what depends on what, which parts are verified, where the `sorry`s hide—becomes challenging. Astrolabe makes these relationships visible and navigable.
+Lean 4 projects grow into thousands of interconnected theorems. Astrolabe parses your project, visualizes the dependency graph in 3D, and lets you explore it interactively—zoom, filter, trace paths, and understand structure at a glance.
 
 ## Features
 
