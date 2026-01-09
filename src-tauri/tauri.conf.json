@@ -6,8 +6,8 @@
   "build": {
     "devUrl": "http://localhost:3000",
     "frontendDist": "../out",
-    "beforeDevCommand": "npm run dev",
-    "beforeBuildCommand": "npm run build"
+    "beforeDevCommand": "pnpm run dev",
+    "beforeBuildCommand": "pnpm run build"
   },
   "app": {
     "windows": [

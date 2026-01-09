@@ -10,7 +10,7 @@
     "lint": "next lint",
     "tauri": "tauri",
     "backend": "cd backend && python3 -m uvicorn astrolabe.server:app --host 127.0.0.1 --port 8765",
-    "dev:all": "npm run backend & npm run tauri dev",
+    "dev:all": "pnpm run backend & pnpm run tauri dev",
     "test": "vitest",
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage"
@@ -50,6 +50,7 @@
     "zustand": "^5.0.9"
   },
   "devDependencies": {
+    "@anthropic-ai/claude-code": "^2.1.2",
     "@tauri-apps/cli": "^2.9.6",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",

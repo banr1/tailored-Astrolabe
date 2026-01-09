@@ -102,7 +102,7 @@ git clone https://github.com/Xinze-Li-Bryan/Astrolabe.git
 cd Astrolabe
 
 # Install frontend dependencies
-npm install
+pnpm install
 
 # Install backend dependencies
 cd backend && pip install -e ".[dev]" && cd ..
@@ -114,11 +114,11 @@ cd backend && pip install -e ".[dev]" && cd ..
 
 ```bash
 # Launch frontend + backend together
-npm run dev:all
+pnpm run dev:all
 
 # Or run separately:
-npm run backend   # Terminal 1: Backend at http://127.0.0.1:8765
-npm run dev       # Terminal 2: Frontend at http://localhost:3000
+pnpm run backend   # Terminal 1: Backend at http://127.0.0.1:8765
+pnpm run dev       # Terminal 2: Frontend at http://localhost:3000
 ```
 
 ### Building Desktop App
@@ -128,7 +128,7 @@ npm run dev       # Terminal 2: Frontend at http://localhost:3000
 ./scripts/build-backend.sh
 
 # 2. Build the Tauri desktop application
-npm run tauri build
+pnpm run tauri build
 ```
 
 The backend is bundled as a sidecar binary using PyInstaller. This means:
@@ -139,7 +139,7 @@ The backend is bundled as a sidecar binary using PyInstaller. This means:
 ### Testing
 
 ```bash
-npm run test            # Frontend tests (Vitest)
+pnpm run test           # Frontend tests (Vitest)
 cd backend && pytest    # Backend tests
 ```
 
