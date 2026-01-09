@@ -77,27 +77,19 @@ Live verification status via Lean LSP:
 
 ## Installation
 
-### Download Release (Recommended)
-
-Download the latest release for your platform from [Releases](https://github.com/Lean-Astrolabe/Astrolabe-Releases/releases).
-
-The desktop app includes everything needed—no Python or Node.js installation required.
-
-### Build from Source
-
-#### Requirements
+### Requirements
 
 - Node.js >= 18
 - Python >= 3.11
 - Rust (for Tauri)
 - Lean 4 / Elan (for the projects you want to visualize)
 
-#### Setup
+### Setup
 
 ```bash
 # Clone repository
-git clone https://github.com/Lean-Astrolabe/Astrolabe.git
-cd astrolabe
+git clone https://github.com/Xinze-Li-Bryan/Astrolabe.git
+cd Astrolabe
 
 # Install frontend dependencies
 npm install
