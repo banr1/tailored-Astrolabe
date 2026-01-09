@@ -10,7 +10,8 @@ Astrolabe is an interactive 3D dependency graph visualization tool for Lean 4 fo
 
 ### Development
 ```bash
-pnpm run dev:all       # Launch frontend + backend together
+pnpm run setup         # First-time setup (creates dev stub for Tauri)
+pnpm run dev:all       # Launch frontend + backend + Tauri together
 pnpm run backend       # Backend only at http://127.0.0.1:8765
 pnpm run dev           # Frontend only at http://localhost:3000
 ```

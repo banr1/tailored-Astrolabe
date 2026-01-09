@@ -113,7 +113,10 @@ cd backend && pip install -e ".[dev]" && cd ..
 ### Development Mode
 
 ```bash
-# Launch frontend + backend together
+# First-time setup (creates dev stub for Tauri sidecar)
+pnpm run setup
+
+# Launch frontend + backend + Tauri desktop app together
 pnpm run dev:all
 
 # Or run separately:
@@ -173,6 +176,7 @@ astrolabe/
 │   └── binaries/               # Packaged backend binary
 │
 └── scripts/
+    ├── setup-dev.sh            # Development environment setup
     └── build-backend.sh        # PyInstaller build script
 ```
 
